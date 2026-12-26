@@ -93,7 +93,3 @@ The analysis helped identify:
 
 **[Vishwas S]**
 
-Data Analyst | Python | SQL | Power BI |
-
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [Your GitHub Profile]
